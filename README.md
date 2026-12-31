@@ -66,4 +66,4 @@ cd src-tauri && cargo test
 bun run tauri build --no-bundle
 ```
 
-For portable distribution, copy `src-tauri/target/release/rinigtool.exe` (renamed to `RINIGTool.exe`) together with `WebView2Loader.dll`.
+
