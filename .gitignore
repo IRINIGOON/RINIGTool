@@ -1,0 +1,15 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+src-tauri/target/
+
+# Portable User Data & Releases
+data/
+/RINIGTool.exe
+/WebView2Loader.dll
+/*.zip
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
